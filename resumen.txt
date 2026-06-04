@@ -1,0 +1,4 @@
+Análisis de: texto.txt
+Líneas:      15
+Palabras:    118
+Caracteres:  849

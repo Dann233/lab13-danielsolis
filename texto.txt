@@ -1,0 +1,15 @@
+La tecnología ha transformado la manera en que vivimos y trabajamos.
+Cada día millones de personas utilizan dispositivos conectados a internet.
+La inteligencia artificial es uno de los avances más importantes del siglo.
+
+Node.js permite ejecutar JavaScript fuera del navegador.
+Con sus módulos nativos podemos leer archivos, crear servidores y más.
+El desarrollo back-end con JavaScript se ha vuelto muy popular.
+
+Los estudiantes de informática aprenden múltiples lenguajes y tecnologías.
+La práctica constante es la clave para mejorar como programador.
+Cada proyecto nuevo es una oportunidad para aprender algo diferente.
+
+El software libre ha democratizado el acceso a herramientas poderosas.
+Comunidades de desarrolladores colaboran en proyectos de código abierto.
+Juntos construyen soluciones que benefician a millones de usuarios.
